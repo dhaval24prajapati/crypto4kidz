@@ -1,0 +1,607 @@
+
+
+html{ scroll-behavior: smooth; }
+body{margin: 0; padding: 0; font-family: 'Oswald'; background: #fff; }
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-BlackItalic.eot');
+    src: url('../fonts/Montserrat-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-BlackItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-BlackItalic.woff') format('woff'),
+        url('../fonts/Montserrat-BlackItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-BlackItalic.svg#Montserrat-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Bold.eot');
+    src: url('../fonts/Montserrat-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Bold.woff2') format('woff2'),
+        url('../fonts/Montserrat-Bold.woff') format('woff'),
+        url('../fonts/Montserrat-Bold.ttf') format('truetype'),
+        url('../fonts/Montserrat-Bold.svg#Montserrat-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Black.eot');
+    src: url('../fonts/Montserrat-Black.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Black.woff2') format('woff2'),
+        url('../fonts/Montserrat-Black.woff') format('woff'),
+        url('../fonts/Montserrat-Black.ttf') format('truetype'),
+        url('../fonts/Montserrat-Black.svg#Montserrat-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-ExtraBold.eot');
+    src: url('../fonts/Montserrat-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-ExtraBold.woff2') format('woff2'),
+        url('../fonts/Montserrat-ExtraBold.woff') format('woff'),
+        url('../fonts/Montserrat-ExtraBold.ttf') format('truetype'),
+        url('../fonts/Montserrat-ExtraBold.svg#Montserrat-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-ExtraLight.eot');
+    src: url('../fonts/Montserrat-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-ExtraLight.woff2') format('woff2'),
+        url('../fonts/Montserrat-ExtraLight.woff') format('woff'),
+        url('../fonts/Montserrat-ExtraLight.ttf') format('truetype'),
+        url('../fonts/Montserrat-ExtraLight.svg#Montserrat-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-ExtraLightItalic.eot');
+    src: url('../fonts/Montserrat-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-ExtraLightItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-ExtraLightItalic.woff') format('woff'),
+        url('../fonts/Montserrat-ExtraLightItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-ExtraLightItalic.svg#Montserrat-ExtraLightItalic') format('svg');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Italic.eot');
+    src: url('../fonts/Montserrat-Italic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Italic.woff2') format('woff2'),
+        url('../fonts/Montserrat-Italic.woff') format('woff'),
+        url('../fonts/Montserrat-Italic.ttf') format('truetype'),
+        url('../fonts/Montserrat-Italic.svg#Montserrat-Italic') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-BoldItalic.eot');
+    src: url('../fonts/Montserrat-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-BoldItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-BoldItalic.woff') format('woff'),
+        url('../fonts/Montserrat-BoldItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-BoldItalic.svg#Montserrat-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-ExtraBoldItalic.eot');
+    src: url('../fonts/Montserrat-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-ExtraBoldItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-ExtraBoldItalic.woff') format('woff'),
+        url('../fonts/Montserrat-ExtraBoldItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-ExtraBoldItalic.svg#Montserrat-ExtraBoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Light.eot');
+    src: url('../fonts/Montserrat-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Light.woff2') format('woff2'),
+        url('../fonts/Montserrat-Light.woff') format('woff'),
+        url('../fonts/Montserrat-Light.ttf') format('truetype'),
+        url('../fonts/Montserrat-Light.svg#Montserrat-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Medium.eot');
+    src: url('../fonts/Montserrat-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Medium.woff2') format('woff2'),
+        url('../fonts/Montserrat-Medium.woff') format('woff'),
+        url('../fonts/Montserrat-Medium.ttf') format('truetype'),
+        url('../fonts/Montserrat-Medium.svg#Montserrat-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-LightItalic.eot');
+    src: url('../fonts/Montserrat-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-LightItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-LightItalic.woff') format('woff'),
+        url('../fonts/Montserrat-LightItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-LightItalic.svg#Montserrat-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-MediumItalic.eot');
+    src: url('../fonts/Montserrat-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-MediumItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-MediumItalic.woff') format('woff'),
+        url('../fonts/Montserrat-MediumItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-MediumItalic.svg#Montserrat-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-ThinItalic.eot');
+    src: url('../fonts/Montserrat-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-ThinItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-ThinItalic.woff') format('woff'),
+        url('../fonts/Montserrat-ThinItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-ThinItalic.svg#Montserrat-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Regular.eot');
+    src: url('../fonts/Montserrat-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Regular.woff2') format('woff2'),
+        url('../fonts/Montserrat-Regular.woff') format('woff'),
+        url('../fonts/Montserrat-Regular.ttf') format('truetype'),
+        url('../fonts/Montserrat-Regular.svg#Montserrat-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-Thin.eot');
+    src: url('../fonts/Montserrat-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-Thin.woff2') format('woff2'),
+        url('../fonts/Montserrat-Thin.woff') format('woff'),
+        url('../fonts/Montserrat-Thin.ttf') format('truetype'),
+        url('../fonts/Montserrat-Thin.svg#Montserrat-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-SemiBoldItalic.eot');
+    src: url('../fonts/Montserrat-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-SemiBoldItalic.woff2') format('woff2'),
+        url('../fonts/Montserrat-SemiBoldItalic.woff') format('woff'),
+        url('../fonts/Montserrat-SemiBoldItalic.ttf') format('truetype'),
+        url('../fonts/Montserrat-SemiBoldItalic.svg#Montserrat-SemiBoldItalic') format('svg');
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-SemiBold.eot');
+    src: url('../fonts/Montserrat-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Montserrat-SemiBold.woff2') format('woff2'),
+        url('../fonts/Montserrat-SemiBold.woff') format('woff'),
+        url('../fonts/Montserrat-SemiBold.ttf') format('truetype'),
+        url('../fonts/Montserrat-SemiBold.svg#Montserrat-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald-Bold.eot');
+    src: url('../fonts/Oswald-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Oswald-Bold.woff2') format('woff2'),
+        url('../fonts/Oswald-Bold.woff') format('woff'),
+        url('../fonts/Oswald-Bold.ttf') format('truetype'),
+        url('../fonts/Oswald-Bold.svg#Oswald-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald-ExtraLight.eot');
+    src: url('../fonts/Oswald-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Oswald-ExtraLight.woff2') format('woff2'),
+        url('../fonts/Oswald-ExtraLight.woff') format('woff'),
+        url('../fonts/Oswald-ExtraLight.ttf') format('truetype'),
+        url('../fonts/Oswald-ExtraLight.svg#Oswald-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald-Light.eot');
+    src: url('../fonts/Oswald-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Oswald-Light.woff2') format('woff2'),
+        url('../fonts/Oswald-Light.woff') format('woff'),
+        url('../fonts/Oswald-Light.ttf') format('truetype'),
+        url('../fonts/Oswald-Light.svg#Oswald-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald-SemiBold.eot');
+    src: url('../fonts/Oswald-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Oswald-SemiBold.woff2') format('woff2'),
+        url('../fonts/Oswald-SemiBold.woff') format('woff'),
+        url('../fonts/Oswald-SemiBold.ttf') format('truetype'),
+        url('../fonts/Oswald-SemiBold.svg#Oswald-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald-Regular.eot');
+    src: url('../fonts/Oswald-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Oswald-Regular.woff2') format('woff2'),
+        url('../fonts/Oswald-Regular.woff') format('woff'),
+        url('../fonts/Oswald-Regular.ttf') format('truetype'),
+        url('../fonts/Oswald-Regular.svg#Oswald-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald-Medium.eot');
+    src: url('../fonts/Oswald-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Oswald-Medium.woff2') format('woff2'),
+        url('../fonts/Oswald-Medium.woff') format('woff'),
+        url('../fonts/Oswald-Medium.ttf') format('truetype'),
+        url('../fonts/Oswald-Medium.svg#Oswald-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+a { color:#fff }
+a:hover { color:#004071; }
+a:hover, a:focus { text-decoration: none; } 
+.form-control:focus { box-shadow: none; border-color:#7c7c82; }
+select { -webkit-appearance: none; -moz-appearance: none; appearance: none; }
+textarea { resize: none; }
+*:hover, *:focus, *:active { outline: none; }
+.btn, button, .btn:hover, button:hover, .btn:focus, button:focus { outline: none; box-shadow: none; } 
+html { min-height: 100%;position: relative; }
+body{ font-family: 'Montserrat', sans-serif; margin: 0; padding: 0; color: #222232; }
+header { background: #fff; }
+.header_bg .navbar-brand img { max-width: 270px; padding: 13px 0 0; }
+.header_bg .navbar-nav li{ list-style: none; display: inline-block; margin-right: 30px; }
+.header_bg .navbar-nav li a{ display: inline-block; font-size: 14px; color: #222232; padding: 7px 20px; font-family: 'Montserrat'; font-weight: 400; text-transform: uppercase;  font-weight: 700; text-decoration: none; transition: all 0.4s ease;border-bottom: 2px solid #fff; color: #333; }
+.header_bg .navbar-nav li a:hover { border-bottom: 2px solid #4fc392; color:#4fc392; }
+
+.header_bg .navbar-nav li.active a { color: #4fc392;}
+.social_media { display: inline-block;margin-left: 20px; }
+.social_media a { display: inline-block; }
+.social_media a img { width: 23px; margin: 0 5px; }
+.header_bg .navbar-expand-md .navbar-nav .nav-link { padding-right: 0; padding-left: 0; }
+.banner_section img { width: 100%; }
+
+header.header_bg .navbar { padding: 0rem 1rem 6px; }
+header.header_bg .collapse { padding-top: .5rem; }
+header.header_bg .navbar-brand{ padding-top: 0;margin-top: -5px;margin-right: 0; }
+
+/* sacred_shinobi_clan start*/
+.sacred_shinobi_clan { background: #fff; padding: 60px 0; position: relative;}
+.sacred_shinobi_clan:after { content: ""; position: absolute; right: 0; top: 30px; background: url(../img/women_aunty.png) right top no-repeat; width: 233px; height: 400px; }
+.sacred_shinobi_clan_img img { width: 100%; }
+.sacred_shinobi_clan_contant { padding-top: 100px; }
+.sacred_shinobi_clan_contant span { font-size: 15px; }
+.sacred_shinobi_clan_contant h1 { text-transform: uppercase; position: relative; font-size: 45px; font-weight: 700; margin-bottom: 0; color: #0C4446; font-family: 'Oswald'; }
+.sacred_shinobi_clan_contant h1:before { content: ""; width: 80px; height: 3px; background: #94E5D4; position: absolute; bottom: -15px; }
+.sacred_shinobi_clan_text p { font-size: 15px; line-height: 25px; margin-top: 30px; padding: 0 110px 0px 0px; color: #0C4446; font-family: 'Montserrat'; font-weight: 400; letter-spacing: 1px; }
+/* sacred_shinobi_clan end*/
+
+/* club_benefits start*/
+.club_benefits_header h2 { position: relative; font-size: 45px; margin-bottom: 50px; color: #0C4446; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; display: flex; justify-content: center; }
+.club_benefits_header h2:before { content: ""; width: 80px; height: 3px; background: #94E5D4; position: absolute; bottom: -20px; }
+.club_benefits_pera { font-size: 15px; letter-spacing: 1px; line-height: 24px; color: #0C4446; font-family: 'Montserrat'; font-weight: 400; padding: 0 25px; }
+
+
+.club_benefits_img img {padding: 20px; width: 210px;margin: 0 auto; display: block; }
+.club_benefits_box{ position: relative; }
+.club_benefits_box:after { content: ""; background: url(../img/rectangle_bg.png) 0 0 no-repeat; background-size: 100%; height: 100%; position: absolute; top: 110px; width: 100%; left: 0; z-index: -1; }
+section#benefits { padding-bottom: 100px; margin-bottom: 50px; }
+/* club_benefits end*/
+
+
+/* Path of a Shinobi start */
+.path_shinobi_section { background: url(../img/section4_bg.png) 0 0 no-repeat; padding: 70px 0 130px; position: relative; background-size: 100% 100%; z-index: 1;}
+
+
+
+
+
+.path_shinobi_box, .pashi_box2, .pashi_box3, .pashi_box4, .pashi_box5{ max-width: 330px;width: 100%;height: 260px;padding: 20px 0;position: relative; }
+
+.path_shinobi_box { margin: 0 auto; background: url(../img/img_light_blue.png) 0 0 no-repeat;  background-size: 100%;  }
+.pashi_box2 {margin: 0 auto; background: url(../img/img_light_green.png) 0 0 no-repeat;background-size: 100%; }
+.pashi_box3 {margin: 0 auto; background: url(../img/img_light_darkblue.png) 0 0 no-repeat; background-size: 100%; }
+.pashi_box4 {margin: 0 auto; background: url(../img/img_light_perpal.png) 0 0 no-repeat; background-size: 100%; }
+.pashi_box4 {margin: 0 auto; background: url(../img/img_blul.png) 0 0 no-repeat;background-size: 100%; }
+
+
+.main_bg { position: relative; display: flex; justify-content: center;  align-items: center; height: 100%;}
+
+.path_shinobi_box:hover{ transform: scale(1) }
+.sold_tip_text { line-height: 19px; color: #fff; padding: 0 39px; font-family: 'Montserrat'; font-size: 14px;
+    font-weight: 500;  letter-spacing: 1px; text-align: center;  margin-top: -65px; }
+
+.sold_tip {position: absolute;right: -60px; bottom: 42px;}
+.sold_tip2 { position: absolute; right: -23px; top: -78px;}
+.sold_tip3 {position: absolute; bottom: 30px; right: -10px;}
+.sold_tip4 { position: absolute; bottom: 10px; right: -30px;}
+.sold_tip5 { position: absolute; left: -60px;  top: 20px;}
+.sold_tip img, .sold_tip2 img, .sold_tip3 img, .sold_tip4 img, .sold_tip5 img { width: 110px; }
+
+.path_shinobi_border_doted { background: url(../img/doted-border.png) 0 0 no-repeat; padding: 60px 0 100px; position: absolute; height: 341px; max-width: 100%; background-position: center center; background-size: 100% 100%; z-index: 0; width: 100%; top: 43%; transform: translateY(10px); }
+.big_box_size .sold_tip { left: 50px; }
+
+.path_shinobi_box.big_box_size .sold_tip_text { padding-left: 50px; padding-top: 0; padding-right: 60px; }
+.big_box_size { background: url(../img/border-shap3.png) right 0 no-repeat; padding: 20px 0; position: relative; height: 248px; margin-top: 64px; margin-bottom: 20px; background-size: 100% 100%; display: flex; justify-content: center; align-items: center; }
+/* Path of a Shinobi end */
+
+
+
+
+/* FAQ start start */
+/* -----------------> can start accordion style copy from here ------------------------*/
+.faq_section { background:#fff; padding:50px 0 0px; position: relative; height: auto; }
+.faq_header { text-transform: uppercase; position: relative; font-size: 42px; font-weight: 700; margin-bottom: 0; color: #0C4446; font-family: 'Oswald'; }
+.faq_header:after { content: ""; width: 80px; height: 3px; background: #94E5D4; position: absolute; bottom: -20px; left: 0; }
+.faq_count { margin: 20px 0 0 0; width: 100%; }
+.accordion .fa { color: #59CE8C;margin-right: 0.5rem; font-size: 17px; position: relative; top: 2px; float: right; }
+.faq_count .card-header button { width: 100%; display: inline-block; text-align: left; cursor: pointer; color: #000; font-size: 20px; text-decoration: none; font-weight: 600; padding: 0; font-family: 'Oswald'; }
+.faq_count .card { border: none; background-color: #fff; margin-bottom: 0; border-bottom: 2px solid #EFEFEF; border-radius: 0; }
+.faq_count .card-header{background-color: transparent; border-bottom: none;padding:23px 0px 23px 0px;}
+.faq_count .card-body{padding:0}
+.card-body p strong { color: #000; display: flex; padding-right: 10px; }
+.card-body p { color: #3C3C43; font-size: 16px; font-family: 'Montserrat'; font-weight: 400;padding:0 ; display: flex; }
+.faq_img img { text-align: center; margin: 0 auto; display: block; }
+/* ---------- accordion style end --------------------------------------- */
+/* FAQ start end */
+
+.footer_section{ background: #0C4446;text-align: center; margin-top: 40px; }
+.footer {  padding-top: 20px; }
+.copyright-text{color: #fff; font-size: 16px; font-family: 'Montserrat';font-weight: 500; padding-bottom: 15px; }
+
+
+/*---------- roadmap start ----------*/
+.roadmap {background-image: url(../img/roadmap-bg.png); background-repeat: no-repeat; background-position: 0; padding: 70px 0 130px; position: relative; background-size: 100% 100%; z-index: 1; }
+.roadmap_header { text-align: center; color: #fff; padding-top: 100px; padding-bottom: 20px; position: relative; font-size: 45px; margin-bottom: 50px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; display: flex; justify-content: center; }
+.roadmap_header:before { content: ""; width: 80px; height: 3px; background: #94E5D4; position: absolute; bottom: 0px; }
+.roadmap-col {color: #fff; max-width: 850px; margin: 0 auto;}
+.roadmap-col .roadmapCol-title {display: flex; align-items: center;}
+.roadmap-col .roadmapCol-title .number {font-family: 'Oswald'; font-weight: 400; width: 90px; height: 90px; border-radius: 100%; font-size: 40px; line-height: normal; display: flex; align-items: center; justify-content: center; }
+.roadmap-col .roadmapCol-title .title { border-radius: 0 100px 100px 0; letter-spacing: 0.1em; text-transform: uppercase; font-family: 'Oswald'; font-weight: 400; font-size: 30px; line-height: 32px; flex: 1; display: flex; align-items: center; padding: 8px 5px 10px 50px; margin-left: -27px;}
+.roadmap-col.roadmapCol-1 .roadmapCol-title .number {background-color: #507BB2;}
+.roadmap-col.roadmapCol-1 .roadmapCol-title .title {background: linear-gradient(90deg, #507BB2 1.56%, #4E177B 97.02%);}
+.roadmap-col.roadmapCol-2 .roadmapCol-title .number {background: #31A0A8;}
+.roadmap-col.roadmapCol-2 .roadmapCol-title .title {background: linear-gradient(90deg, #31A1A8 1.23%, #507BB2 98.58%);}
+.roadmap-col.roadmapCol-3 .roadmapCol-title .number {background: #59CE8C;}
+.roadmap-col.roadmapCol-3 .roadmapCol-title .title {background: linear-gradient(90deg, #59CE8C 1.56%, #076A61 95.6%);}
+.roadmap-col .roadmapCol-content {display: flex;  align-items: center;} 
+.roadmap-col .roadmapCol-content .year { background: rgb(255 255 255 / 30%); position: relative; width: 160px; text-align: center; height: 60px; display: flex; align-items: center; justify-content: center; font-family: 'Oswald'; font-weight: 400; letter-spacing: 0.05em; font-size: 34px; line-height: 34px; padding: 0 0 2px; transform: rotate(-90deg); margin-left: -33px; }
+.roadmap-col .roadmapCol-content .year:after { position: absolute; left: -25px; top: 0; content: ""; border-top: 30px solid transparent; border-right: 25px solid rgb(255 255 255 / 30%); border-bottom: 30px solid transparent; }
+.roadmap-col .roadmapCol-content ul { flex: 1; margin:10px 40px 20px 0; padding: 0; }
+.roadmap-col .roadmapCol-content ul li { font-family: 'Montserrat'; font-size: 17px; font-weight: 300; line-height: 26px; letter-spacing: 0.05em; text-transform: capitalize; margin-bottom: 20px;}
+/*---------- roadmap end ----------*/
+
+/*-------------- our Team start --------------*/
+.ourTeam_header { text-align: center; color: #000; padding-top: 70px; padding-bottom: 20px; position: relative; font-size: 45px; margin-bottom: 50px; font-family: 'Oswald'; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; display: flex; justify-content: center; }
+.ourTeam_header:before { content: ""; width: 80px; height: 3px; background: #94E5D4; position: absolute; bottom: 0px; z-index: 1; }
+.ourTeam_col {background: #FAF9F9; box-shadow: 0px 10px 21px rgb(0 0 0 / 10%); border-radius: 10px; padding: 20px 20px 30px; margin-bottom: 40px; min-height: 255px;}
+.ourTeam_col .img-name {display: flex; align-items: center;}
+.ourTeam_col .img-name .img {width: 120px; height: 120px; overflow: hidden;}
+.ourTeam_col .img-name .img img {max-width: 100%; width: 100%; height: 100%; object-fit: cover; border-radius: 100%;}
+.ourTeam_col .img-name .namePost {margin-left: 20px;}
+.ourTeam_col .img-name .namePost .name {letter-spacing: 0.05em; text-transform: uppercase; color: #000; font-family: 'Oswald'; font-weight: 700; font-size: 22px;}
+.ourTeam_col .img-name .namePost .post {letter-spacing: 0.05em; text-transform: uppercase; color: #000; font-family: 'Oswald'; font-weight: 400; font-size: 16px;}
+.ourTeam_col .content {font-family: 'Montserrat'; font-weight: 400; letter-spacing: 0.05em; text-transform: capitalize; color: #000; font-size: 15px; line-height: 22px; margin-top: 20px;}
+
+
+
+
+
+
+
+
+/*=====================================================================================
+                    Responsive start 
+ =====================================================================================*/
+
+@media(max-width: 1199px){
+.header_bg .navbar-brand img { max-width: 430px; }
+.sold_tip, .sold_tip3, .sold_tip4 {  right: 0; bottom: 0;}
+.club_benefits_img img { padding: 20px; width: 170px; margin: 0 auto; text-align: center; display: block;}
+.club_benefits_pera{ padding: 0 15px;font-size: 15px;letter-spacing: 0px;}
+
+.roadmap {padding: 70px 0 110px;}
+.ourTeam_header {padding-top: 50px;}
+.ourTeam_col {min-height: 280px;}
+
+
+}
+
+
+@media(max-width:991px){
+.header_bg .navbar-brand img { max-width: 190px;}
+.header_bg .navbar-nav li{ margin-right: 10px; }
+.header_bg .navbar-nav li a{ font-size: 13px; }
+header.header_bg .navbar-brand{ margin-top: 0; }
+.sacred_shinobi_clan_contant{ padding-top: 30px; }
+
+.path_shinobi_box.big_box_size .sold_tip_text{  padding: 0 20px; }
+.club_benefits_pera{line-height: 20px; max-width: 273px; margin: 0 auto;}
+.club_benefits_section { padding: 0px 0 40px;}
+section#benefits{ margin-bottom: 0; padding-bottom: 0;}
+.sacred_shinobi_clan_contant h1, .club_benefits_header h2, .roadmap_header, .ourTeam_header, .faq_header{ font-size: 35px; }
+.sacred_shinobi_clan_img img { width: 100%; max-width: 400px; margin: 0 auto; display: block; }
+
+.sold_tip_text{ margin-top: -30px; padding: 0 30px;}
+.sold_tip, .sold_tip3, .sold_tip4{margin-top: 0; bottom: -60px;}
+.path_shinobi_box, .pashi_box2, .pashi_box3, .pashi_box4, .pashi_box5{ height: 200px;margin-bottom: 60px;}
+.faq_img img{ width: 310px;}
+.club_benefits_box:after { height: 310px; background-size: 270px; background-position: center; margin-top: -50px;}
+.club_benefits_box { position: relative; height: 400px;}
+.sacred_shinobi_clan:after{width: 152px; height: 259px; background-size: 120px;}
+.sacred_shinobi_clan_text p{ padding-right: 0;}
+.path_shinobi_border_doted{ top: 43%;}
+
+.roadmap {padding: 70px 0 90px;} 
+.ourTeam_header {padding-top: 20px;}
+.ourTeam_col {min-height: 300px;}
+.ourTeam_col .img-name .namePost .post br {display: none;}
+
+
+}
+
+@media(max-width: 767px){
+.header_bg .navbar-brand img{ padding:0;}
+.navbar-brand{ margin: 0; padding:0; }
+.navbar{ padding: .5rem 15px; }
+.navbar-brand img{ max-width: 50px; }
+.navbar-nav li a{ font-size: 13px; padding: 7px 10px !important; text-align: center; }
+header.header_bg .navbar{padding: .5rem 15px;}
+.social_media { text-align: center; margin: 0 auto; display: block; padding: 5px 0 0; }
+.navbar-toggler{  padding: 3px 9px; border:2px solid #000000; cursor: pointer; }
+.navbar-toggler .navbar-toggler-icon{ width: inherit;  height: inherit; color:#000; } 
+.navbar-collapse{ position: absolute; left: 0; top: 100%; margin:0; padding:0 15px; background: #f1f1f1; width: 100%;z-index:10; }
+.header_bg .navbar-nav li a{ width: 100%; }
+header.header_bg .collapse{ padding-bottom: .5rem; padding-top: 0; }
+.sacred_shinobi_clan_contant h1, .club_benefits_header h2, .roadmap_header, .ourTeam_header, .faq_header{ font-size: 30px; }
+.sacred_shinobi_clan_text p{ margin-top: 20px; padding: 0; }
+
+.club_benefits_img img{ max-width: 130px; }
+.club_benefits_box{ margin-bottom: 20px; }
+.club_benefits_pera{ padding-top: 20px; max-width: 270px; margin: 0 auto; }
+.path_shinobi_section, .sacred_shinobi_clan{  background-size: cover; padding-top: 40px; }
+.path_shinobi_section{ padding-top: 100px;}
+.faq_count .card-header button{ white-space: normal; font-size: 14px; }
+.faq_section{padding: 15px 0 0px;}
+.faq_header{ margin-bottom: 10px; }
+.path_shinobi_border_doted{ display: none; }
+.big_box_size .sold_tip { left: 5px; }
+.big_box_size{ margin-top: 40px; }
+
+.faq_img img{ width: 100%; margin-top: 30px;}
+.sold_tip{  right: auto; top: -80px;  bottom: auto; left: auto;}
+
+.roadmap {padding: 70px 0 120px;}
+.ourTeam_header {padding-top: 0;}
+.roadmap-col .roadmapCol-title .number {width: 75px; height: 75px; font-size: 32px;}
+.roadmap-col .roadmapCol-title .title {font-size: 25px; line-height: 26px; margin-left: -20px;}
+.roadmap-col .roadmapCol-content .year {width: 150px; height: 55px; font-size: 28px;}
+.roadmap-col .roadmapCol-content .year:after {left: -22px; border-top: 28px solid transparent; border-right: 22px solid rgb(255 255 255 / 30%); border-bottom: 28px solid transparent;}
+.ourTeam_col {min-height: initial;} 
+
+}
+
+
+@media(max-width: 575px){
+.container { margin-right: auto; margin-left: auto;padding-right: 15px; padding-left: 15px; width: 100%; }
+
+.roadmap_header{ padding-top: 20px; }
+.club_benefits_section { padding: 20px 0 0px; }
+.sacred_shinobi_clan_contant h1, .club_benefits_header h2, .roadmap_header, .ourTeam_header, .faq_header { font-size: 22px;line-height: 27px; }
+.sold_tip img { width: 100px; }
+.path_shinobi_section:before { left: 0; width: 80px; height: 140px; background-size: 100%; bottom: 0; }
+
+.faq_count .card-header button{ font-size: 16px; }
+.faq_count .card-header{padding: 15px 0px 10px 0px;}
+.card-body p{ display: block; padding: 0; }
+.footer{ margin-top: 15px; }
+.accordion .fa{margin-right: 0; font-size: 20px;}
+.header_bg .navbar-brand img{ max-width: 200px; }
+.path_shinobi_box.big_box_size .sold_tip_text { padding: 0 30px; }
+.sold_tip2 { position: absolute; right: auto;  top: -100px;}
+.sold_tip { right: auto;  left: auto;}
+.sold_tip_text { margin-top: -30px; padding: 0 20px; font-size: 13px; line-height: 15px;}
+.sold_tip, .sold_tip2, .sold_tip3, .sold_tip4, .sold_tip5 {margin-top: 0; bottom:auto; top: -53px; left: auto; right: auto;}
+.sacred_shinobi_clan_img img{ max-width: 280px;}
+.sacred_shinobi_clan:after{height: 169px; background-size: 80px;}
+.sold_tip img, .sold_tip2 img, .sold_tip3 img, .sold_tip4 img, .sold_tip5 img { width: 70px;}
+
+.roadmap {background-size: cover;}
+.roadmap-col .roadmapCol-title .title {font-size: 23px; line-height: 22px;}
+.roadmap-col .roadmapCol-title .number {width: 65px; height: 65px; font-size: 27px;}
+.roadmap-col .roadmapCol-content .year {width: 120px; height: 45px; font-size: 24px; padding: 0 0 4px;}
+.roadmap-col .roadmapCol-content .year:after {left: -16px; border-top: 23px solid transparent; border-right: 16px solid rgb(255 255 255 / 30%); border-bottom: 23px solid transparent;}
+.roadmap-col .roadmapCol-content ul {margin: 10px 0 0 0; }
+.roadmap-col .roadmapCol-content ul li {font-size: 15px; line-height: 23px; margin-bottom: 15px;}
+
+.ourTeam_col {padding: 20px 20px 25px; margin-bottom: 30px;}
+.ourTeam_col .img-name .img {width: 100px; height: 100px;}
+.ourTeam_col .img-name .namePost .name {font-size: 20px;}
+.ourTeam_col .img-name .namePost .post {font-size: 15px;}
+.ourTeam_col .content {font-size: 14px; line-height: 20px; margin-top: 15px;}
+
+
+}
+
+@media(max-width: 480px){
+    .sacred_shinobi_clan_img img {  width: 60%;}
+    .roadmap-col .roadmapCol-title .title {padding: 8px 5px 10px 35px;}
+}
